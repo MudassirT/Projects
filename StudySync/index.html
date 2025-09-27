@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Fjalla+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Varela+Round&display=swap" rel="stylesheet">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100%;
+            height: 100%;
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        header{
+            width: 70rem;
+            height: 7rem;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logoitems{
+            width: 16.5rem;
+            height: 8rem;
+        }
+        #logoanchor{
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            gap: 0.5rem;
+        }
+        #logoimage{
+            width: 2.5rem;
+            height: 2.5rem;
+        }
+        #logotext{
+            font-size: 2.6rem;
+            color: black;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+        }
+        nav{
+            width: 400px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .navitems{
+            color: rgba(0, 0, 0, 0.412);
+            text-decoration: none;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        .navitems:hover{
+            color:rgba(0, 0, 255, 0.674);
+        }
+        #headerbutton{
+            background-color: rgba(0, 0, 255, 0.674);
+            color: white;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 0.8rem;
+            padding: 0.6rem;
+            border-radius: 5px;
+            padding-left: 1.1rem;
+            padding-right: 1.1rem;
+            text-decoration: none;
+        }
+        main{
+            width: 100%;
+            height: 100%;
+            margin: auto;
+            padding-top: 3rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+        #content1items p{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+        #content1items{
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            animation-name: content1items;
+            animation-duration: 4s;
+            animation-timing-function: ease-out;
+            animation-delay: 0.2s;
+            position: relative;
+        }
+        @keyframes content1items {
+            from{
+                right: 75rem;
+                opacity: 0;
+            }
+            to{
+                right: 0px;
+                opacity: 1;
+            }
+        }
+        .content1{
+            display: flex;
+            justify-content: space-between;
+            padding-left: 210.200px;
+            padding-right: 210.200px; 
+        }
+        #content1image{
+            width: 30rem;
+            height: 30rem;
+        }
+        #content1image img{
+            width: 30rem;
+            height: 30rem;
+            border-radius: 1rem;
+        }
+        #content1firstpara{
+            color: rgba(0, 0, 255, 0.627);
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 0.3em;
+        }
+        #content1secondheading{
+            font-size: 2.8rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800 ;
+            font-style: normal;
+        }
+        #content1thirdpara{
+            color: rgba(0, 0, 0, 0.515);
+            max-width: 26rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500 ;
+            font-style: normal;
+        }
+        #content1buttons{
+            display: flex;
+            justify-content: space-evenly;
+            width: 15rem;
+        }
+        #content1buttons #button1{
+            background-color: rgba(0, 0, 255, 0.674);
+            color: white;
+            padding: 0.55rem;
+            padding-left: 1.1rem;
+            padding-right: 1.1rem;
+            border-radius: 5px;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+            text-decoration: none;
+        }
+        #content1buttons #button2{
+            background-color: rgba(0, 0, 0, 0.751);
+            color: white;
+            padding: 0.55rem;
+            padding-left: 1.1rem;
+            padding-right: 1.1rem;
+            border-radius: 5px;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+            text-decoration: none;
+        }
+        .content2{
+            margin: auto;
+            width: 35rem;
+            padding-top: 2rem;
+            padding-bottom: 1rem;
+            animation-name: content2;
+            animation-duration: 3.5s;
+            animation-timing-function: ease-out;
+            animation-delay: 0.2s;
+            position: relative;
+        }
+        @keyframes content2 {
+            from{
+                right: 80rem;
+            }
+            to{
+                right: 0;
+            }
+        }
+        .content2 h2{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 800;
+            font-style: normal;
+            text-align: center;
+            font-size: 1.8rem;
+        }
+        #content2items{
+            display: flex;
+            justify-content: space-evenly;
+            background-color:rgba(0, 0, 0, 0.07);
+            align-items: center;
+            height: 4.4rem;
+            border-radius: 5px;
+            margin-top: 1.05rem;
+        }
+        .content2boxes{
+            display: flex;
+            color: rgba(152, 151, 151, 0.722);
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+            text-align: center;
+            font-size: 0.9rem;
+            gap: 0.3rem;
+            align-items: center;
+        }
+        .content2boxes img{
+            width: 1.2rem;
+            height: 1.2rem;
+        }
+        .content3{
+            background-color:rgba(0, 0, 0, 0.07);
+            width: 100%;
+            height: 50rem;
+            padding: 2rem;
+        }
+        #content3items{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+            text-align: center;
+            padding-top: 0.4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        #content3items h2{
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+        #content3para1{
+           padding-top: 1.5rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            color: rgba(0, 0, 0, 0.515);
+            max-width: 50rem;
+        }
+        #advantagecarditem1{
+            background-color: rgb(88, 88, 211);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        #advantagecarditem1 img{
+            width: 30px;
+            height: 30px;
+        }
+        #advantagecarditem1image{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem1para1{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:700;
+            font-style: normal;
+            color: white;
+            font-size: 1.2rem;
+        }
+        #advantagecarditem1para2{
+            max-width: 20rem;
+            color: white;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:400;
+            font-style: normal;
+            font-size: 1rem;
+        }
+        #advantagecards{
+            display: grid;
+            grid-template-rows:repeat(3,1fr);
+            grid-template-columns: repeat(2,1fr);
+            gap: 1.4rem; 
+            margin-top: 2.5rem;
+        }
+        #advantagecarditem2{
+            background-color: rgba(228, 22, 22, 0.559);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        #advantagecarditem1image2{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem1image3 img{
+                width: 30px;
+                height: 30px;
+        }
+        #advantagecarditem1image2 img{
+                width: 30px;
+                height: 30px;
+        }
+        #advantagecarditem1image4 img{
+                width: 30px;
+                height: 30px;
+        }
+        #advantagecarditem1image5 img{
+                width: 30px;
+                height: 30px;
+        }
+        #advantagecarditem1image6 img{
+                width: 25px;
+                height: 25px;
+        }
+        #advantagecarditem1image3{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem1image4{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem1image5{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem1image6{
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #advantagecarditem3{
+            background-color: rgba(226, 205, 12, 0.989);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        #advantagecarditem4{
+            background-color: rgba(13, 192, 168, 0.9);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        #advantagecarditem5{
+            background-color: rgba(12, 169, 12, 0.875);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        #advantagecarditem6{
+            background-color: rgba(69, 39, 81, 0.629);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            border-radius: 5px;
+            height: 11.5rem;
+            padding: 0.5rem;
+            padding-bottom: 1.2rem;
+        }
+        .content4{
+            margin-top: 0.7rem;
+            padding-left: 230.200px;
+            padding-right: 230.200px;
+        }
+        #content4cards{
+            margin-top: 1.2rem;
+            display: flex;
+            gap: 1.2rem;
+        }
+        #content4para1{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:700;
+            font-style: normal;
+            font-size: 2rem;
+            text-align: center;
+        }
+        #content4cardno1{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            /* border: 1px solid black; */
+            gap: 1.2rem;
+            padding: 2rem;
+            height: 13.8rem;
+            border-radius: 8px;
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+            box-shadow: 0px 0px 3px 0.5px rgba(0, 0, 0, 0.247);
+            transition:transform 0.4s;
+        }
+        #content4cardno1:hover{
+            transform: scale(1.04);
+            box-shadow: 0px 0px 3px 0.5px rgba(0, 0, 255, 0.515);
+        }
+        #content4cardno1para1{
+            color: rgba(0, 0, 0, 0.515);
+            max-width: 20rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:500;
+            font-style: normal;
+            font-size: 0.8rem;
+        }
+        #content4cardno1 img{
+            width: 4rem;
+            height: 4rem;
+        }
+        #avatardetailpara1{
+            color: rgba(0, 0, 255, 0.477);
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:600;
+            font-style: normal;
+            font-size: 1rem;
+        }
+        #avatardetailpara2{
+            text-align: center;
+            font-size: 0.8rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-weight:500;
+            font-style: normal;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        .content5{
+            display: flex;
+            padding-left: 210.200px;
+            padding-right: 210.200px;
+            margin-top: 1.8rem;
+        }
+        #content5image img{
+            width: 35rem;
+            height: 20rem;
+            border-top-left-radius: 2px;
+            border-bottom-left-radius: 2px;
+        }
+        #content5items{
+            width: 35rem;
+            height: 20rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            background-color:rgba(0, 0, 0, 0.07);
+            border-top-right-radius: 2px;
+            border-bottom-right-radius: 2px;
+        }
+        #content5items{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #content5para2{
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #content5para1{
+            color: rgba(69, 69, 247, 0.956);
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+        #content5itemscontainer{
+            width: 28rem;
+            height: 12rem;
+            padding-top: 1rem;
+        }
+        #content5itemscontainer p,a,span{
+            font-size: 0.8rem;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #content5para3anchor{
+            color: blue;
+        }
+        #contentinput{
+            width: 12rem;
+            height: 2rem;
+            margin-top: 0.8rem;
+            margin-bottom: 0.8rem;
+            border: 0.5px solid rgba(0, 0, 0, 0.29);
+            margin-right: 0.4rem;
+            padding-left: 0.2rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+        #content5button{
+            width: 4rem;
+            text-decoration: none;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            padding: 0.47rem;
+            background-color: rgba(69, 69, 247, 0.859);
+            color: white;
+            padding-left: 0.9rem;
+            padding-right: 0.9rem;
+        }
+
+        footer{
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+        #footercontent1{
+            display: flex;
+            justify-content: space-between;
+            padding-left: 225.200px;
+            padding-right: 225.200px;
+        }
+        #footercontent1item1box1{
+            display: flex;
+            gap: 0.3rem;
+        }
+        #footercontent1item1box1 img{
+            width: 1.4rem;
+            height: 1.4rem;
+        }
+        #footercontent1item1box1 h2{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+        #footercontent1item1box2{
+            display: flex;
+            gap: 0.8rem;
+        }
+        #footercontent1item1box2 img{
+            width: 1.2rem;
+            height: 1.2rem;
+        }
+        #footercontent1item1{
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        #footercontent1item1 p{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #footercontent1item2{
+            display: flex;
+            gap: 7rem;
+        }
+        #footercontent1item2box1{
+            display: flex;
+            flex-direction: column;
+            gap: 1.3rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #footercontent1item2box1 p{
+            font-weight: 600;
+            color: black;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+        }
+        #footercontent1item2box1 a{
+            text-decoration: none;
+        }
+        #footercontent1item2box2{
+            display: flex;
+            flex-direction: column;
+            gap: 1.3rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #footercontent1item2box2 p{
+            font-weight: 600;
+            color: black;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+        }
+        #footercontent1item2box2 a{
+            text-decoration: none;
+        }
+        #footercontent1item2box3{
+            display: flex;
+            flex-direction: column;
+            gap: 1.3rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #footercontent1item2box3 p{
+            font-weight: 600;
+            color: black;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+        }
+        #footercontent1item2box3 a{
+            text-decoration: none;
+        }
+        #footercontent1item2box4{
+            display: flex;
+            flex-direction: column;
+            gap: 1.3rem;
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+        }
+        #footercontent1item2box4 p{
+            font-weight: 600;
+            color: black;
+            font-size: 0.9rem;
+            margin-bottom: 0.8rem;
+        }
+        #footercontent1item2box4 a{
+            text-decoration: none;
+        }
+        #footercontent1item2box2anchor2{
+            max-width: 3rem;
+        }
+        #footercontent2{
+            font-family: "Inter", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: rgba(0, 0, 0, 0.515);
+            height: 4rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-top: 1px solid rgba(0, 0, 0, 0.07);
+            width: 60rem;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logoitems">
+                <a id="logoanchor" href="#">
+                    <img src="./Images/StudySyn.svg" alt="Logoimage" id="logoimage">
+                    <p id="logotext">StudySync</p>
+                </a>
+            </div>
+            <nav>
+                <a href="#" class="navitems">Home</a>
+                <a href="#" class="navitems">Features</a>
+                <a href="#" class="navitems">Pricing</a>
+                <a href="#" class="navitems">Blog</a>
+                <a href="#" class="navitems">About</a>
+            </nav>
+            <a href="#" id="headerbutton">Contact Us</a>
+        </header>
+        <main>
+            <div class="content1">
+                <div id="content1items">
+                    <p id="content1firstpara">Very Proud To Introduce</p>
+                    <h1 id="content1secondheading">Seamless Learning For Brighter Futures</h1>
+                    <p id="content1thirdpara">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deleniti quam esse, officia quaerat similique reprehenderit Lorem ipsum, dolor sit amet consectetur adipisicing elit. Libero numquam eum quisquam aliquam molestiae assumenda. Lorem ipsum dolor sit amet.</p>
+                    <div id="content1buttons">
+                        <a href="#" id="button1">Start Now</a>
+                        <a href="#" id="button2">Take Tour</a>
+                    </div>
+                </div>
+                <div id="content1image">
+                    <img src="./Images/usgs-hoS3dzgpHzw-unsplash.jpg" alt="ColoursImage" loading="lazy">
+                </div>
+            </div>
+            <div class="content2">
+                <h2>Trusted By The Best</h2>
+                <div id="content2items">
+                    <div id="content2box1" class="content2boxes">
+                        <img src="./Images/Google.svg" alt="GoogleLogo">
+                        <p>Google</p>
+                    </div>
+                    <div id="content2box2" class="content2boxes">
+                        <img src="./Images/Microsoft.svg" alt="MicrosoftLogo">
+                        <p>Microsoft</p>
+                    </div>
+                    <div id="content2box3" class="content2boxes">
+                        <img src="./Images/linkedin.svg" alt="LinkedinLogo">
+                        <p>Linkedin
+                        </p>
+                    </div>
+                    <div id="content2box4" class="content2boxes">
+                        <img src="./Images/VectorEdu.svg" alt="VectorEduLogo" id="content2image4">
+                        <p>VectorEdu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content3">
+                <div id="content3items">
+                    <h2>Our Competitive Advantage</h2>
+                    <p id="content3para1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quidem eaque nesciunt odio maxime, quo quaerat. Minus voluptate quos dolores blanditiis.</p>
+                    <div id="advantagecards">
+                        <div id="advantagecarditem1">
+                            <div id="advantagecarditem1image">
+                                <img src="Images/PersonalizedLearn.svg" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">Personalized Learning</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                        <div id="advantagecarditem2">
+                            <div id="advantagecarditem1image2">
+                                <img src="Images/Affordability.svg" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">Affordability</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                        <div id="advantagecarditem3">
+                            <div id="advantagecarditem1image3">
+                                <img src="Images/IndustryPatner.svg" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">Personalized Learning</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                        <div id="advantagecarditem4">
+                            <div id="advantagecarditem1image4">
+                                <img src="Images/InnovativeTech.svg" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">InnovativeTech</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                        <div id="advantagecarditem5">
+                            <div id="advantagecarditem1image5">
+                                <img src="Images/phone-icon-png--clipart-best-17.png" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">Responsive Support</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                        <div id="advantagecarditem6">
+                            <div id="advantagecarditem1image6">
+                                <img src="Images/Analytics.svg" alt="image">
+                            </div>
+                            <p id="advantagecarditem1para1">Analytics And Insights</p>
+                            <p id="advantagecarditem1para2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat provident cumque vel nostrum.</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content4">
+                <p id="content4para1">What Other Says About Us</p>
+                <div id="content4cards">
+                    <div id="content4cardno1">
+                        <p id="content4cardno1para1">"Lorem ipsum dolor sit, ametition consectetur adipis elit. libero assumenda accusamus lorem items. Lorem ipsum dolor sit amet like down Lorem, ipsum dolor lor lorem ad this profile to make the bigious"</p>
+                        <img src="./Images/avatar1.png" alt="">
+                        <div id="avatardetail">
+                            <p id="avatardetailpara1">Sans Johnson</p>
+                            <p id="avatardetailpara2">8th Grade English Teaher</p>
+                        </div>
+                    </div>
+                    <div id="content4cardno1">
+                        <p id="content4cardno1para1">"Lorem ipsum dolor sit, ametition consectetur adipis elit. libero assumenda accusamus lorem items. Lorem ipsum dolor sit amet like down Lorem, ipsum dolor lor lorem ad this profile to make the bigious"</p>
+                        <img src="./Images/avatar2.png" alt="">
+                        <div id="avatardetail">
+                            <p id="avatardetailpara1">Mark Davis</p>
+                            <p id="avatardetailpara2">Parent</p>
+                        </div>
+                    </div>
+                    <div id="content4cardno1">
+                        <p id="content4cardno1para1">"Lorem ipsum dolor sit, ametition consectetur adipis elit. libero assumenda accusamus lorem items. Lorem ipsum dolor sit amet like down Lorem, ipsum dolor lor lorem ad this profile to make the bigious"</p>
+                        <img src="./Images/avatar3.png" alt="">
+                        <div id="avatardetail">
+                            <p id="avatardetailpara1">Dr. James Carter</p>
+                            <p id="avatardetailpara2">School Administrator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content5">
+                <div id="content5image">
+                    <img src="./Images/img (1).png" alt="">
+                </div>
+                <div id="content5items">
+                    <div id="content5itemscontainer">
+                        <h1 id="content5para1">Get The Latest Updates</h1>
+                        <p id="content5para2">Sign up for our newsletter</p>
+                        <input type="email" placeholder="Email" id="contentinput">
+                        <a href="#" id="content5button">Send</a>
+                        <br>
+                        <div id="content5para3">
+                            <span id="content5para3">By signing up to our newsletter you agree to our </span>
+                            <a href="#" id="content5para3anchor">Term of Services</a>
+                            <span>and </span>
+                            <a href="#" id="content5para3anchor">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div id="footercontent1">
+                <div id="footercontent1item1">
+                    <div id="footercontent1item1box1">
+                        <img src="./Images/StudySyn.svg" alt="Image">
+                        <h2>StudySync</h2>
+                    </div>
+                    <p>Seamless Learning For Brighter Future</p>
+                    <div id="footercontent1item1box2">
+                        <img src="./Images/instagram (1).svg" alt="">
+                        <img src="./Images/twitter.svg" alt="">
+                        <img src="./Images/linkedin-copy (1).svg" alt="">
+                        <img src="./Images/github.svg" alt="">
+                    </div>
+                </div>
+                <div id="footercontent1item2">
+                    <div id="footercontent1item2box1">
+                        <p id="footercontent1item2box1para1">Products</p>
+                        <a href="#" id="footercontent1item2box1anchor1">Overview</a>
+                        <a href="#" id="footercontent1item2box1anchor2">Solutions</a>
+                        <a href="#" id="footercontent1item2box1anchor3">Pricing</a>
+                        <a href="#" id="footercontent1item2box1anchor4">Customers</a>
+                    </div>
+                    <div id="footercontent1item2box2">
+                        <p id="footercontent1item2box2para1">Company</p>
+                        <a href="#" id="footercontent1item2box2anchor1">About</a>
+                        <a href="#" id="footercontent1item2box2anchor2">Investor Relations</a>
+                        <a href="#" id="footercontent1item2box2anchor3">Jobs</a>
+                        <a href="#" id="footercontent1item2box2anchor4">Press</a>
+                        <a href="#" id="footercontent1item2box2anchor5">Blogs</a>
+                    </div>
+                    <div id="footercontent1item2box3">
+                        <p id="footercontent1item2box3para1">Support</p>
+                        <a href="#" id="footercontent1item2box3anchor1">Contact</a>
+                        <a href="#" id="footercontent1item2box3anchor2">Documentation</a>
+                        <a href="#" id="footercontent1item2box3anchor3">Chat</a>
+                        <a href="#" id="footercontent1item2box3anchor4">FAQ</a>
+                    </div>
+                    <div id="footercontent1item2box4">
+                        <p id="footercontent1item2box4para1">Legal</p>
+                        <a href="#" id="footercontent1item2box4anchor1">Terms of Services</a>
+                        <a href="#" id="footercontent1item2box4anchor2">Privacy Policy</a>
+                        <a href="#" id="footercontent1item2box4anchor3">Cookie Setting</a>
+                    </div>
+                </div>
+            </div>
+            <div id="footercontent2">
+                <p>&copy 2021 - Present StudySync. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

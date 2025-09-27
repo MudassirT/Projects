@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Varela Round", sans-serif;
+            font-weight: 400;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+        }
+        .container{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: auto;
+        }
+        #wedtitle{
+           font-style: normal;
+           margin-top: 30px;
+        }
+        #weddetails{
+            max-width: 700px;
+            text-align: center;
+            margin-top: 20px;
+            color: rgba(0, 0, 0, 0.596);
+        }
+        main{
+            max-width: 1500px;
+            margin: 35px;
+            height: 100%;
+            padding-left: 15rem;
+            padding-right: 15rem;
+            display: grid;
+            grid-template-rows: repeat(3,1fr);
+            grid-template-columns: repeat(4,1fr);
+            gap: 0.7rem;
+            justify-content: center;
+            /* grid-template-columns: repeat(auto-fit , minmax(270px,280px)); */
+            
+        }
+        @media (max-width:833px) {
+            main{
+                grid-template-rows: repeat(12,1fr);
+                grid-template-columns: repeat(1,1fr);
+            }
+        }
+        @media (min-width:833px) and (max-width:1080px) {
+            main{
+                grid-template-rows: repeat(6,1fr);
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+        @media (min-width:1080px) and (max-width:1160px) {
+            main{
+                grid-template-rows: repeat(4,1fr);
+                grid-template-columns: repeat(3,1fr);
+            }
+        }
+        .card1{
+            border-radius: 5px;
+            border: 1px solid black;
+            height: 380px;
+        }
+        .apiimagecontainer{
+            width: 100%;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            height: 180px;
+            overflow: hidden;
+        }
+        #apiimage{
+            width:100%;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            max-height: 100%;
+        }
+        #apiimage:hover{
+            transform: scale(1.1);
+        }
+        #cardtitle{
+            text-decoration: none;
+            font-weight:700;
+            color: black;
+            font-size: 1.1rem;
+           font-family: "DM Sans", sans-serif;
+            font-optical-sizing: auto; 
+        }
+        #cardtitle:hover{
+            color: rgb(0, 0, 255);
+        }
+        .carditems{
+            padding: 15px;
+        }
+        #cardpara{
+            color: rgba(0, 0, 0, 0.596);
+            margin-top: 10px;
+            font-size: 0.95rem;
+        }
+        #customerimage{
+            border-radius: 50px;
+            border: 1px solid black;
+            width: 40px;
+            height: 40px;
+        }
+        .customerdetail{
+            width: 300px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+        }
+        #customername{
+            color: rgba(0, 34, 255, 0.637);
+        }
+        .customernamecontainer{
+            padding-left: 8px;
+            font-size: 0.9rem;
+        }
+        button{
+            border: 1px solid black;
+            width: 100px;
+            height: 30px;
+            padding-left: 8px;
+            padding-right: 8px;
+            font-size: 0.85rem;
+            border-radius: 0.3rem;
+        }
+        .customerdetaildiv{
+            display: flex;
+            justify-content: space-between;
+            width: 240px;
+            align-items: center;
+            margin-top: 10px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="wedtitle">Mudassir Blogs</h1>
+        <p id="weddetails">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero vel beatae libero natus voluptate ducimus hic labore provident facere harum.</p>
+        <main>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src=" https://picsum.photos/600/400" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600?grayscale" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/id/237/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600?blur" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src=" https://picsum.photos/600/400" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/seed/nature/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600?grayscale" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src=" https://picsum.photos/600/400" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="card1">
+                <a href="#1" id="cardanchor">
+                    <div class="apiimagecontainer">
+                        <img src="https://picsum.photos/seed/nature/800/600" alt="image" loading="lazy" id="apiimage">
+                    </div>
+                    <div class="carditems">
+                        <a href="#" id="cardtitle">Art Of Mindfulness</a>
+                        <p id="cardpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis doloremque tempore consequuntur sunt, maiores sequi.</p>
+                        <div class="customerdetaildiv">
+                            <div class="customerdetail">
+                                <img src="https://api.dicebear.com/7.x/notionists/svg?seed=John?size=64" alt="Customer" id="customerimage" loading="lazy">
+                                <div class="customernamecontainer">
+                                    <p id="customername">John Doe</p>
+                                    <p>Sep 15,2021</p>
+                                </div>
+                            </div>    
+                            <button>Technology</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

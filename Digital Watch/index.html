@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Watch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .container{
+            border: 1px solid White;
+            width: 28.5%;
+            height: 22%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container2{
+            border: 1px solid White;
+            width: 88.5%;
+            height: 75%;
+        }
+        #clock{
+            color: red;
+            font-size: 4.2rem;
+            padding: 1rem;
+        }
+        #title{
+            font-size: 3.5rem;
+            text-align: center;
+            color: white;
+            font-family: "Saira", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            padding-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <p id="title">Digital Watch</p>
+    <div class="container">
+        <div class="container2">
+            <p id="clock"></p>
+        </div>
+    </div>
+    <script>
+        let presentTime = ()=>{
+            let clock = document.getElementById("clock")
+            clock.innerText = new Date().toLocaleTimeString()
+        }
+        presentTime();
+        const intervalId = setInterval(()=>{
+            presentTime();
+        },1000);
+    </script>
+</body>
+</html>
