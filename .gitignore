@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.sw?
+
+# Local dev / hosting
+node_modules/
+.vercel
+*.log

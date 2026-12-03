@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify project entrypoints
+        run: |
+          for dir in blog-website digital-watch js-async-promises js-dom-events js-fetch-closures js-fundamentals leetgraph studysync todo-list; do
+            test -f "$dir/index.html"
+          done
+          test -d studysync/images
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check JavaScript syntax
+        run: |
+          while IFS= read -r -d '' file; do
+            echo "Checking $file"
+            node --check "$file"
+          done < <(find . -name '*.js' -not -path './.git/*' -print0)

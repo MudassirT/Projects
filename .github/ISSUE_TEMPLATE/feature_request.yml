@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new HTML/CSS/JS mini-project or enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Idea / Motivation
+      description: Describe the new project or enhancement.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Details
+      description: Outline expected UI, layout, and JavaScript behavior.
+    validations:
+      required: true
